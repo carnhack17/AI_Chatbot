@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 AI Pet Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Pet Animation Canvas -->
+        <div class="pet-area">
+            <canvas id="petCanvas"></canvas>
+            <div id="speechBubble" class="speech-bubble hidden">
+                <p id="bubbleText"></p>
+            </div>
+        </div>
+
+        <!-- Chat Interface -->
+        <div class="chat-panel">
+            <div class="chat-header">
+                <h2>🐾 Pet Assistant</h2>
+                <div class="header-buttons">
+                    <button id="historyBtn" class="icon-btn" title="Action History">📋</button>
+                    <button id="permissionsBtn" class="icon-btn" title="Permissions">🔒</button>
+                    <button id="settingsBtn" class="icon-btn" title="Settings">⚙️</button>
+                </div>
+            </div>
+
+            <div id="chatHistory" class="chat-history"></div>
+
+            <div class="chat-input-area">
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Talk to your pet..."
+                    autocomplete="off"
+                >
+                <button id="sendBtn" class="send-btn">Send</button>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <!-- Permissions Modal -->
+        <div id="permissionsModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🔒 Folder Permissions</h3>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div id="allowedFolders" class="folders-list"></div>
+                    <button id="addFolderBtn" class="btn-primary">+ Add Folder</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- History Modal -->
+        <div id="historyModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>📋 Action History</h3>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div id="historyList" class="history-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Modal -->
+        <div id="settingsModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>⚙️ Settings</h3>
+                    <button class="close-btn">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="setting-group">
+                        <label for="personalitySelect">Pet Personality:</label>
+                        <select id="personalitySelect">
+                            <option value="fun">🎉 Fun & Playful</option>
+                            <option value="coach">💪 Coach & Motivating</option>
+                            <option value="business">💼 Professional</option>
+                            <option value="dev">👨‍💻 Developer</option>
+                        </select>
+                    </div>
+                    <div class="setting-group">
+                        <label for="petTypeSelect">Pet Type:</label>
+                        <select id="petTypeSelect">
+                            <option value="cat">🐱 Cat</option>
+                            <option value="dog">🐕 Dog</option>
+                            <option value="fox">🦊 Fox</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="pet.js"></script>
+    <script src="chat.js"></script>
+    <script src="permissions.js"></script>
+</body>
+</html>

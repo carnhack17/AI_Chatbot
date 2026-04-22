@@ -1,0 +1,21 @@
+{
+  "name": "ai-pet-assistant",
+  "version": "1.0.0",
+  "description": "An animated AI pet assistant for desktop with file management capabilities",
+  "main": "main.js",
+  "author": "Your Name",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^latest",
+    "electron-builder": "^latest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^latest",
+    "dotenv": "^latest"
+  }
+}
